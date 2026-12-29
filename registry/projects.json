@@ -3,7 +3,7 @@
     "name": "_project-index",
     "schema_version": "1.0.0",
     "owner": "sbvcid",
-    "updated_at": "2026-09-18"
+    "updated_at": "2026-12-29"
   },
   "projects": [
     {
@@ -160,6 +160,33 @@
       "machine_observed": {
         "visibility": "public",
         "default_branch": "master"
+      },
+      "relationships": {
+        "depends_on": [],
+        "used_by": []
+      }
+    },
+    {
+      "id": "cad-workbench",
+      "identity": {
+        "name": "cad-workbench",
+        "repository": "sbvcid/cad-workbench"
+      },
+      "human_defined": {
+        "status": "active",
+        "role": "cad-workbench",
+        "purpose": "Cross-platform Python + ezdxf architectural 2D DXF drafting workbench for humans and AI agents (Windows, macOS Apple Silicon, Linux)."
+      },
+      "machine_observed": {
+        "visibility": "public",
+        "default_branch": "main",
+        "last_commit": "44f972542aa235a4506d269d3e3eaadf43ac3b8b",
+        "indexed_at": "2026-12-29T08:40:42Z",
+        "indexed_commit": "44f972542aa235a4506d269d3e3eaadf43ac3b8b",
+        "languages": [
+          "Python"
+        ],
+        "archived": false
       },
       "relationships": {
         "depends_on": [],
